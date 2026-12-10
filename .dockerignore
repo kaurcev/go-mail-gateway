@@ -1,0 +1,14 @@
+# Локальные секреты и окружение
+.data
+.env
+.env.*
+
+# Бинарники и временные файлы сборки
+mail-gateway
+project_context.txt
+*.log
+
+# Системные и IDE файлы
+.DS_Store
+.idea/
+.vscode/
